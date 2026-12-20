@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ふらテニ｜学生のための、ふらっとテニス相手探し</title>
+  <meta name="description" content="ふらテニは、大学生・大学院生・専門学生・短大生のためのテニス相手マッチング。打ちたい日に、近くの学生と。登録無料。">
+
+  <!-- タブのアイコン -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- リンクを送ったときのカード（OGP）。SITE_URL は公開したら本当のURLに置きかえる -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ふらテニ｜学生のための、ふらっとテニス相手探し">
+  <meta property="og:description" content="テニスしたい日に、ふらっと相手が見つかる。学生限定・登録無料。">
+  <meta property="og:url" content="SITE_URL/">
+  <meta property="og:image" content="SITE_URL/ogp.png">
+  <meta property="og:site_name" content="ふらテニ">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- アクセス解析（Google Analytics）。GA_ID を本当の測定ID（G-から始まる）に置きかえると動き出す -->
+  <script>
+    window.GA_ID = "GA_ID";
+    if (window.GA_ID.startsWith("G-")) {
+      const s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=" + window.GA_ID;
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", window.GA_ID);
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header class="header">
+    <a href="#" class="logo">ふらテニ<span class="logo-en">Fura Teni</span></a>
+    <nav class="header-nav">
+      <a href="https://www.instagram.com/fura__teni/" class="header-insta" target="_blank" rel="noopener">
+        <span class="ig-icon" aria-hidden="true"></span>
+        <span class="ig-text">Instagram</span>
+      </a>
+      <a href="https://lin.ee/ZhOMmyW" class="header-btn" target="_blank" rel="noopener">無料で登録</a>
+    </nav>
+  </header>
+
+  <!-- ファーストビュー -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="label">For students — 学生限定・登録無料</p>
+      <h1 class="hero-title">
+        テニスしたい日に、<br>
+        ふらっと相手が<br>見つかる。
+      </h1>
+      <p class="hero-lead">
+        サークルに入りそびれた人も、もっと打ちたい人も。<br>
+        近くの学生と、気軽にテニスを。
+      </p>
+      <div class="hero-actions">
+        <a href="https://lin.ee/ZhOMmyW" class="btn" target="_blank" rel="noopener">LINEで無料登録する<span class="arrow">→</span></a>
+        <a href="https://www.instagram.com/fura__teni/" class="link-insta" target="_blank" rel="noopener"><span class="ig-icon" aria-hidden="true"></span><span class="ig-text">Instagramで雰囲気を見る</span></a>
+      </div>
+      <p class="hero-note">大学生・大学院生・専門学生・短大生ならだれでも</p>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <svg viewBox="0 0 300 440" class="court">
+        <rect x="10" y="0" width="280" height="440" rx="14" class="bg" />
+        <rect x="30" y="20" width="240" height="400" />
+        <line x1="60" y1="20" x2="60" y2="420" />
+        <line x1="240" y1="20" x2="240" y2="420" />
+        <line x1="60" y1="115" x2="240" y2="115" />
+        <line x1="60" y1="325" x2="240" y2="325" />
+        <line x1="150" y1="115" x2="150" y2="325" />
+        <line x1="10" y1="220" x2="290" y2="220" class="net" />
+        <circle cx="196" cy="168" r="7" class="ball" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- こんな人に -->
+  <section class="section">
+    <div class="section-head">
+      <p class="num">01</p>
+      <div>
+        <p class="label">For you</p>
+        <h2 class="section-title">こんな人におすすめ</h2>
+      </div>
+    </div>
+    <div class="cols">
+      <div class="col fade">
+        <p class="col-num">01</p>
+        <h3>テニス仲間がいない</h3>
+        <p>サークルや部活に入りそびれた。<br class="pc">でもテニスはしたい。</p>
+      </div>
+      <div class="col fade">
+        <p class="col-num">02</p>
+        <h3>もっとうまくなりたい</h3>
+        <p>練習量を増やしたいのに、<br class="pc">一緒にやる相手がいない。</p>
+      </div>
+      <div class="col fade">
+        <p class="col-num">03</p>
+        <h3>新しい友達もほしい</h3>
+        <p>その日限りでもOK。<br class="pc">気が合えばそのまま仲良くなれる。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- なぜ作ったか -->
+  <section class="story-wrap">
+    <div class="story fade">
+      <p class="label label-light">Our story</p>
+      <h2 class="story-title">ふらテニを作った理由</h2>
+      <p>
+        「テニスしたい」と思っても、<br class="pc">
+        いざとなると相手がいない。
+      </p>
+      <p>
+        サークルは今さら入りづらい。<br class="pc">
+        もっと練習したいけど、スクールは高いし時間も短いから、なかなか手が出せない。<br class="pc">
+        同じように困っている学生は、きっとたくさんいるはず。
+      </p>
+      <p>
+        だから、学生同士が気軽につながれる場所を自分で作りました。<br class="pc">
+        1対1でも、友達と一緒でも。ふらっとテニスを楽しもう。
+      </p>
+      <p class="story-sign">— ふらテニ運営（現役大学生）</p>
+    </div>
+  </section>
+
+  <!-- 使い方 -->
+  <section class="section">
+    <div class="section-head">
+      <p class="num">02</p>
+      <div>
+        <p class="label">How it works</p>
+        <h2 class="section-title">使い方は3ステップ</h2>
+      </div>
+    </div>
+    <ol class="steps">
+      <li class="step fade">
+        <span class="step-num">Step 1</span>
+        <h3>公式LINEを友だち追加</h3>
+        <p>ボタンからLINEを追加。個人のLINEが相手に見えることはありません。</p>
+      </li>
+      <li class="step fade">
+        <span class="step-num">Step 2</span>
+        <h3>フォームで登録</h3>
+        <p>レベルや打てるエリア（「◯◯駅から何分」など）を入力。数分で終わります。</p>
+      </li>
+      <li class="step fade">
+        <span class="step-num">Step 3</span>
+        <h3>相手が見つかったらお知らせ</h3>
+        <p>相手のプロフィールを見てOKなら、マッチング成立。あとはコートで会うだけ。</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 安心・ルール -->
+  <section class="section">
+    <div class="section-head">
+      <p class="num">03</p>
+      <div>
+        <p class="label">Our rules</p>
+        <h2 class="section-title">安心して使うためのルール</h2>
+      </div>
+    </div>
+    <dl class="rules">
+      <div class="rule fade">
+        <dt>学生だけのサービス</dt>
+        <dd>登録できるのは大学生・大学院生・専門学生・短大生だけです。</dd>
+      </div>
+      <div class="rule fade">
+        <dt>会うのは「OK」した相手だけ</dt>
+        <dd>相手のプロフィールを見て、お互いにOKしたときだけマッチング成立。LINEの交換もそのあとです。</dd>
+      </div>
+      <div class="rule rule-strong fade">
+        <dt>連絡なしのキャンセルは、1回で利用停止</dt>
+        <dd>来られなくなったときは、必ず事前に相手と運営にLINEで連絡してください。体調不良などやむを得ない場合は、運営に相談してください。</dd>
+      </div>
+      <div class="rule fade">
+        <dt>困ったら、すぐ運営へ</dt>
+        <dd>トラブルや気になることがあれば、公式LINEでいつでも相談できます。</dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- 料金 -->
+  <section class="price-wrap">
+    <div class="price fade">
+      <p class="label">Price</p>
+      <p class="price-num">無料</p>
+      <p class="price-text">登録もマッチングも無料。<br class="sp">コート代は一緒に打つ人で割り勘です。</p>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section">
+    <div class="section-head">
+      <p class="num">04</p>
+      <div>
+        <p class="label">FAQ</p>
+        <h2 class="section-title">よくある質問</h2>
+      </div>
+    </div>
+    <div class="faq">
+      <details class="faq-item">
+        <summary>初心者でも大丈夫？</summary>
+        <p>大丈夫です。登録のときにレベルを聞くので、近いレベルの人と組み合わせます。</p>
+      </details>
+      <details class="faq-item">
+        <summary>だれが使えるの？</summary>
+        <p>大学生・大学院生・専門学生・短大生ならだれでもOKです。大学は問いません。</p>
+      </details>
+      <details class="faq-item">
+        <summary>友達と一緒に参加してもいい？</summary>
+        <p>もちろんOKです。1対1でも、友達と一緒でも参加できます。</p>
+      </details>
+      <details class="faq-item">
+        <summary>どこでテニスするの？</summary>
+        <p>登録時に「◯◯駅から何分以内ならOK」を書いてもらい、お互いに行きやすい場所で組み合わせます。コートは参加者で予約します。</p>
+      </details>
+      <details class="faq-item">
+        <summary>本当に無料？</summary>
+        <p>登録・マッチングは無料です。かかるのはコート代（参加者で割り勘）だけです。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- 最後のよびかけ -->
+  <section class="cta">
+    <p class="label label-light">Join us</p>
+    <h2>さあ、ふらっとテニスしよう。</h2>
+    <a href="https://lin.ee/ZhOMmyW" class="btn btn-light" target="_blank" rel="noopener">LINEで無料登録する<span class="arrow">→</span></a>
+    <a href="https://www.instagram.com/fura__teni/" class="link-insta link-insta-light" target="_blank" rel="noopener"><span class="ig-icon" aria-hidden="true"></span><span class="ig-text">Instagram @fura__teni</span></a>
+  </section>
+
+  <footer class="footer">
+    <p class="footer-logo">ふらテニ</p>
+    <a href="https://www.instagram.com/fura__teni/" class="footer-insta" target="_blank" rel="noopener"><span class="ig-icon" aria-hidden="true"></span><span class="ig-text">Instagram</span></a>
+    <p class="ga-note">このサイトでは、利用状況を知るためにGoogle Analyticsを使っています。</p>
+    <p class="copy">© ふらテニ</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
