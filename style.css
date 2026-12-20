@@ -11,7 +11,7 @@
   --line: #dcebe1;
   --jp: "Zen Kaku Gothic New", sans-serif;
   --serif: "Cormorant Garamond", serif;
-  --en: "Inter", sans-serif;
+  --en: "Inter", "Zen Kaku Gothic New", sans-serif;
 }
 
 /* ===== 全体 ===== */
